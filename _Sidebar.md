@@ -1,5 +1,5 @@
 # Project
-- 요구사항 명세서
+- [요구사항 명세서](https://www.notion.so/1a473873401a81e5b2a8d69c7890d0ab)
 - 사용 기술
 - 백로그
 - figma
