@@ -11,6 +11,7 @@
 <div markdown="1">
 
 - [20250225](https://github.com/FRONTENDBOOTCAMP-12th/4th-SBPB/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%E2%80%90-20250225)
+- [20250226](https://github.com/FRONTENDBOOTCAMP-12th/4th-SBPB/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%E2%80%90-20250226)
 
 </div>
 </details>
