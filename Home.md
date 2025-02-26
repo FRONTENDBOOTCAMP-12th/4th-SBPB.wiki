@@ -5,7 +5,7 @@
 ## 팀원 소개
 | **이강현** | **성유진** | **이하늘** | **이효준** |
 | :------: | :------: | :------: | :------: |
-| [<img src="https://avatars.githubusercontent.com/u/167400056?v=4" height=100 width=100> <br/> @llhyeon](https://github.com/llhyeon) |[<img src="https://avatars.githubusercontent.com/u/70882924?v=4" height=100 width=100> <br/> @akman12914](https://github.com/akman12914) | [<img src="https://avatars.githubusercontent.com/u/107540871?v=4" height=100 width=100> <br/> @neulhi](https://github.com/neulhi) | [<img src="https://avatars.githubusercontent.com/u/129651702?v=4" height=100 width=100> <br/> @leeginger](https://github.com/leeginger) 
+| [<img src="https://avatars.githubusercontent.com/u/167400056?v=4" height=100 width=100> <br/> @llhyeon](https://github.com/llhyeon)<br/>팀장 |[<img src="https://avatars.githubusercontent.com/u/70882924?v=4" height=100 width=100> <br/> @akman12914](https://github.com/akman12914)<br/>스크럼관리 | [<img src="https://avatars.githubusercontent.com/u/107540871?v=4" height=100 width=100> <br/> @neulhi](https://github.com/neulhi)<br/>노션관리 | [<img src="https://avatars.githubusercontent.com/u/129651702?v=4" height=100 width=100> <br/> @leeginger](https://github.com/leeginger)<br/>자료제작 
 
 *** 
 
