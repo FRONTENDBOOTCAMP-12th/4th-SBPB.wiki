@@ -14,7 +14,7 @@
 ### 2025. 02
 |일|월|화|수|목|금|토|
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-|23|24|[25](https://github.com/FRONTENDBOOTCAMP-12th/4th-SBPB/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%E2%80%90-20250225)|[26](https://github.com/FRONTENDBOOTCAMP-12th/4th-SBPB/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%E2%80%90-20250226)|27|28|
+|23|24|[25](https://github.com/FRONTENDBOOTCAMP-12th/4th-SBPB/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%E2%80%90-20250225)|[26](https://github.com/FRONTENDBOOTCAMP-12th/4th-SBPB/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%E2%80%90-20250226)|[27](https://github.com/FRONTENDBOOTCAMP-12th/4th-SBPB/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%E2%80%90-20250227)|28|
 
 ### 2025. 03
 |일|월|화|수|목|금|토|
