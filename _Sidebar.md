@@ -23,7 +23,8 @@
 </details>
 
 - 주간 스프린트 
-- 주간 스프린트 회고
+[2주차 스프린트](https://github.com/FRONTENDBOOTCAMP-12th/4th-SBPB/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-2%EC%A3%BC%EC%B0%A8-%E2%80%90-20250310)
+
 
 # Rule
 - 소통 규칙
