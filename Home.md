@@ -21,9 +21,9 @@
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 |||||||1|
 |2|3|[4(기획)](https://github.com/FRONTENDBOOTCAMP-12th/4th-SBPB/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%E2%80%90-20250304)|[5](https://github.com/FRONTENDBOOTCAMP-12th/4th-SBPB/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%E2%80%90-20250305)|[6](https://github.com/FRONTENDBOOTCAMP-12th/4th-SBPB/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%E2%80%90-20250306)|[7](https://github.com/FRONTENDBOOTCAMP-12th/4th-SBPB/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%E2%80%90-20250307)|8|
-|9|[10](https://github.com/FRONTENDBOOTCAMP-12th/4th-SBPB/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%E2%80%90-20250310)|[11](https://github.com/FRONTENDBOOTCAMP-12th/4th-SBPB/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%E2%80%90-20250311)|[12](https://github.com/FRONTENDBOOTCAMP-12th/4th-SBPB/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%E2%80%90-20250312)|[13(중간)](https://github.com/FRONTENDBOOTCAMP-12th/4th-SBPB/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%E2%80%90-20250313)|14|15|
-|16|17|18|19|20|21|22|
-|23|24|25(최종)|||||
+|9|[10](https://github.com/FRONTENDBOOTCAMP-12th/4th-SBPB/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%E2%80%90-20250310)|[11](https://github.com/FRONTENDBOOTCAMP-12th/4th-SBPB/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%E2%80%90-20250311)|[12](https://github.com/FRONTENDBOOTCAMP-12th/4th-SBPB/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%E2%80%90-20250312)|[13(중간)](https://github.com/FRONTENDBOOTCAMP-12th/4th-SBPB/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%E2%80%90-20250313)|[14](https://github.com/FRONTENDBOOTCAMP-12th/4th-SBPB/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC%E2%80%9020250315)|15|
+|16|17|18(점검)|19|20(기능완성)|21|22|
+|23(보완마감)|24|25(최종)|||||
 
 ### 1주차 
 메인기능 페이지 UI 및 공통 컴포넌트 완성, 3/6 DB 스키마 제작
@@ -33,6 +33,11 @@
 ### 2주차(13,14일) 배포 - 성유진
 
 ### 3주차(3/20)까지 전체 기능 완성, 이후 발표 준비 
+* 18일(오후 5:40) 완성 여부 점검
+* 20일 - 기능 전체 완성 
+* 21~23 - 성능 테스트 / 보완
+- 본인 파트 - > 동료 파트 순으로 테스트 및 개선
+* 24 - 발표 준비
 
 캘린더
 https://www.notion.so/4-1a473873401a804c8afeda91ad6eb024
